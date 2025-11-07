@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{
+            background-color: cornflowerblue;
+        }
+        li {
+            flex-grow: 1;
+            padding: 8px;
+        }
+        .ul2{
+            position: absolute;
+            display: none;
+            z-index: 9;
+            background-color: darkviolet;
+        }
+        .menu{
+            position: relative;
+            display: flex;
+            width:100%;
+            background-color: yellowgreen;
+            list-style: none;
+            top: 0%;
+        }
+        .menu > li:hover > .ul2{
+            display: flex;
+            flex-direction: column;
+        }
+        .div1{
+            transition-duration: 0.3s;
+        }
+        .wrapper{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: space-around;
+        }
+        .div1:hover{
+    transform:scale(1.1);
+    }
+    img{
+        border-radius: 10%;
+    } 
+    div{
+        margin-top: 50px;
+    }
+    .div0{
+        margin-top: 50px;
+    }
+    </style>
+</head>
+<body>
+    <nav>
+    <ul class="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="supersell.html">Про supersell</a></li>
+        <li><a href="magazun.html">Магазин</a></li>
+        <li><a href="game.html">Ігри</a></li>
+        <li><a href="5.html">новинки</a></li>
+            <ul class="ul2">
+                <li>Hay Day</li>
+                <li>Clash of Clans</li>
+                <li>Boom Beach</li>
+                <li>Clash Royale</li>
+                <li>Brawl Stars</li>
+                <li>Squad Busters</li>
+            </ul>
+        </li>
+    </ul>
+    </nav>
+    <div class="div0"><img src="Screenshot_1.png" alt=""></div>
+    <br>
+    <div class="wrapper">
+    <div class="div1"><img src="Screenshot_3.png" alt=""></div>
+    <div  class="div1"><img src="Screenshot_4.png" alt=""></div>
+    <div class="div1"><img src="Screenshot_5.png" alt=""></div>
+    <div class="div1"><img src="Screenshot_6.png" alt=""></div>
+    <div class="div1"><img src="Screenshot_7.png" alt=""></div>
+    <div class="div1"><img src="Screenshot_8.png" alt=""></div>
+</div>
+</body>
+</html>

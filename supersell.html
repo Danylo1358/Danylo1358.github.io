@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        body{
+            background-color: cornflowerblue;
+        }
+        .ul2{
+            position: absolute;
+            display: none;
+            z-index: 9;
+            background-color: darkviolet;
+        }
+        .menu{
+            position: fixed;
+            display: flex;
+            width:100%;
+            background-color: yellowgreen;
+            list-style: none;
+            top: 0px;
+        }
+        li {
+            flex-grow: 1;
+            padding: 8px;
+        }
+        .menu > li:hover > .ul2{
+            display: flex;
+            flex-direction: column;
+        }
+       .big > li{
+        font-size: 65px;
+       
+       }
+       .list{
+        margin-left: 20px;
+       }
+       .card2{
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+       }
+       .imgsup{
+        width: 350px;
+        height: 300px;
+       }
+     div{
+        margin-top: 50px;
+      }
+        </style>
+</head>
+<body>
+        <nav>
+    <ul class="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="supersell.html">Про supersell</a></li>
+        <li><a href="magazun.html">Магазин</a></li>
+        <li><a href="game.html">Ігри</a>
+        <li><a href="5.html">новинки</a></li>
+            <ul class="ul2">
+                <li>Hay Day</li>
+                <li>Clash of Clans</li>
+                <li>Boom Beach</li>
+                <li>Clash Royale</li>
+                <li>Brawl Stars</li>
+                <li>Squad Busters</li>
+            </ul>
+        </li>
+    </ul>
+    </nav>
+    <article>
+        <div class="card2">
+            <div>
+                    <ul class="list">
+
+    <ul class="big">📌 1. Загальна інформація</ul>
+
+<li>Назва компанії: Supercell Oy</li>
+
+<li>Країна: Фінляндія</li>
+
+<li>Штаб-квартира: Гельсінкі</li>
+
+<li>Заснована: у 2010 році</li>
+
+<li>Засновник: Ілкка Паананен (Ilkka Paananen)</li>
+
+<li>Сфера діяльності: Розробка мобільних ігор</li>
+</ul>
+<br><br><br>
+<ul  class="list">
+<ul class="big">🎮 2. Найвідоміші ігри</ul>
+
+<li>Clash of Clans</li>
+
+<li>Clash Royale</li>
+
+<li>Brawl Stars</li>
+
+<li>Boom Beach</li>
+
+<li>Hay Day</li>
+</ul>
+</ul>
+
+
+            </div>
+            <img src="Supercell-logo.svg" alt="" class="imgsup" >
+        </div>
+        <h2 align="center">Цікаві факти:</h2>
+<ul>
+<li>Supercell належить китайській компанії Tencent (має контрольний пакет акцій).</li>
+<br>
+<li>Компанія принципово випускає лише ті ігри, які проходять внутрішній відбір — якщо гра не показує сильного потенціалу на стадії тестування, її видаляють, навіть якщо вона майже готова.</li>
+</ul>
+</article>
+</body>
+</html>

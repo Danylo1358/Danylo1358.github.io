@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>super</title>
+    <style>
+       
+        img{
+            width: 200px;
+            height: 200px;
+        border-radius: 10%;
+
+        }
+         body{
+            background-color: cornflowerblue;
+        }
+        li {
+            flex-grow: 1;
+            padding: 8px;
+        }
+        .ul2{
+            position: absolute;
+            display: none;
+            z-index: 9;
+            background-color: darkviolet;
+        }
+        .menu{
+            position: relative;
+            display: flex;
+            width:100%;
+            background-color: yellowgreen;
+            list-style: none;
+        }
+        .menu > li:hover > .ul2{
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover{
+            transform:scale(1.5);
+        }
+        .div3{
+        margin-top: 100px;
+        }
+
+    </style>
+     
+       
+</head>
+<body>
+    <nav>
+    <ul class="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="supersell.html">Про supersell</a></li>
+        <li><a href="magazun.html">Магазин</a></li>
+        <li><a href="game.html">Ігри</a></li>
+        <li><a href="5.html">новинки</a></li>
+            <ul class="ul2">
+                <li>Hay Day</li>
+                <li>Clash of Clans</li>
+                <li>Boom Beach</li>
+                <li>Clash Royale</li>
+                <li>Brawl Stars</li>
+                <li>Squad Busters</li>
+            </ul>
+        </li>
+    </ul>
+    </nav>
+
+    <div class="div3">
+    <a href="https://play.google.com/store/apps/details?id=com.supercell.boombeach" target="_blank"><img src="boom beach.png" alt="" ></a>
+    <a href="https://play.google.com/store/apps/details?id=com.supercell.clashroyale&hl=uk" target="_blank"><img src="Screenshot_СR.png " alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=com.supercell.squad&hl=uk" target="_blank"><img src="ійфв ифіеукі.png" alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=com.supercell.clashofclans&hl=uk" target="_blank"><img src="Screenshot_CoC.png" alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=uk" target="_blank"><img src="Screenshot_BS.png" alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=com.supercell.moco" target="_blank"><img src="Mo.co.png" alt=""></a>
+    </div>
+</body>
+</html>
